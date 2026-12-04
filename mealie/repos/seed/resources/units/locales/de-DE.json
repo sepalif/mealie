@@ -47,6 +47,18 @@
         "description": "",
         "abbreviation": "ml"
     },
+    "centiliter": {
+        "name": "Zentiliter",
+        "plural_name": "Zentiliter",
+        "description": "",
+        "abbreviation": "cl"
+    },
+    "deciliter": {
+        "name": "Deziliter",
+        "plural_name": "Deziliter",
+        "description": "",
+        "abbreviation": "dl"
+    },
     "liter": {
         "name": "Liter",
         "plural_name": "Liter",
@@ -135,6 +147,12 @@
     "pinch": {
         "name": "Prise",
         "plural_name": "Prisen",
+        "description": "",
+        "abbreviation": ""
+    },
+    "sprig": {
+        "name": "Zweig",
+        "plural_name": "Zweige",
         "description": "",
         "abbreviation": ""
     }

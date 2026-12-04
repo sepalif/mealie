@@ -47,6 +47,18 @@
         "description": "",
         "abbreviation": "ml"
     },
+    "centiliter": {
+        "name": "centiliter",
+        "plural_name": "centiliter",
+        "description": "",
+        "abbreviation": "cl"
+    },
+    "deciliter": {
+        "name": "deciliter",
+        "plural_name": "deciliters",
+        "description": "",
+        "abbreviation": "dl"
+    },
     "liter": {
         "name": "liter",
         "plural_name": "liter",
@@ -135,6 +147,12 @@
     "pinch": {
         "name": "nypa",
         "plural_name": "nypor",
+        "description": "",
+        "abbreviation": ""
+    },
+    "sprig": {
+        "name": "kvist",
+        "plural_name": "kvistar",
         "description": "",
         "abbreviation": ""
     }
